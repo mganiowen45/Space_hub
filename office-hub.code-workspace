@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "E:/e-commerce_project/office-hub"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../demo/e-commerce_project/office-hub"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "office-hub",
+		"liveServer.settings.port": 5501
+	}
+}

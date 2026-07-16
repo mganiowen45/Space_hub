@@ -1,0 +1,6 @@
+DirectoryIndex index.php index.html
+
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+)\.html$ $1.php [R=302,L]
+
