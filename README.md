@@ -101,3 +101,4 @@ dashboard.php    Customer dashboard
 - Image deletion and primary image switching can be extended later.
 - The project assumes a local XAMPP environment and default root MySQL credentials.
 
+
